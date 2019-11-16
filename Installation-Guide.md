@@ -30,7 +30,7 @@ Then these as the Paste settings:
 
 7. Open `[inferno-collection]/inferno-whitelist/server.lua`.
 8. Set `Config.RefreshTime` to your liking (less than 10 minutes is not suggested for rate limiting purposes).
-9. Copy the URL of the Pasten you jusr created and place it in `Config.PasteBinURL`.
+9. Copy the URL of the Paste you just created and place it in `Config.PasteBinURL`.
 10. Open `https://pastebin.com/api` in your browser, and copy "Your Unique Developer API Key":
 
 ![](https://i.imgur.com/fkywpVC.png)
