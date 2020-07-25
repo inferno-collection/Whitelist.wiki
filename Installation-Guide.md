@@ -36,7 +36,7 @@ Then these as the Paste settings:
 ![](https://i.imgur.com/fkywpVC.png)
 
 11. Paste your Key in `Config.APIDevKey`.
-12. Open `https://pastebin.com/api/api_user_key.html` in your browser, fill in the details (you'll need the key you just collected), then click "create api_user_key".
+12. Getting the APIUserKey is more complex, you'll need to send a POST request through a program such as PostMan to PasteBin's API. [See Here](https://pastebin.com/doc_api#8) for more information.
 13. Copy the key it provides you and place it in `Config.APIUserKey`.
 14. Save and close the server file, you don't need to touch this file ever again!
 15. For information on how to add people to the whitelist, see this [whitelisting guide](https://github.com/inferno-collection/Whitelist/wiki).
