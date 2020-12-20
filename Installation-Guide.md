@@ -31,12 +31,12 @@ Then these as the Paste settings:
 7. Open `[inferno-collection]/inferno-whitelist/server.lua`.
 8. Set `Config.RefreshTime` to your liking (less than 10 minutes is not suggested for rate limiting purposes).
 9. Copy the URL of the Paste you just created and place it in `Config.PasteBinURL`.
-10. Open `https://pastebin.com/api` in your browser, and copy "Your Unique Developer API Key":
+10. Open `https://pastebin.com/doc_api` in your browser, and copy "Your Unique Developer API Key":
 
 ![](https://i.imgur.com/fkywpVC.png)
 
 11. Paste your Key in `Config.APIDevKey`.
-12. Getting the APIUserKey is more complex, you'll need to send a POST request through a program such as PostMan to PasteBin's API. [See Here](https://pastebin.com/doc_api#8) for more information.
+12. Getting the APIUserKey is more complex, you'll need to send a POST request through a program such as PostMan to PasteBin's API. [See Here](https://i.imgur.com/vpplhiv.png) for more information.
 13. Copy the key it provides you and place it in `Config.APIUserKey`.
 14. Save and close the server file, you don't need to touch this file ever again!
 15. For information on how to add people to the whitelist, see this [whitelisting guide](https://github.com/inferno-collection/Whitelist/wiki).
